@@ -2,7 +2,7 @@
 
 A calm, satisfying stress relief game where you throw and smash plates against kitchen walls. Built with vanilla HTML, CSS, and JavaScript using the Canvas API and Web Audio API.
 
-🔗 **Live Demo:** [your-link-here.vercel.app](#) ← update after deploying
+🔗 **Live Demo:** [plate-smash-p0nt42jzv-arbinitas-projects.vercel.app]
 
 ---
 
