@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plate Smash — Stress Relief Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="game">
+
+    <canvas id="c"></canvas>
+
+    <!-- HUD -->
+    <div id="hud">
+      <div class="pill" id="sc">Smashed: 0</div>
+      <div id="bar-wrap">
+        <div id="bar"></div>
+      </div>
+      <div class="pill" id="sl">Stress: 100%</div>
+    </div>
+
+    <!-- Hint text -->
+    <p id="hint">Drag a plate — aim at any wall and release</p>
+
+    <!-- Word pop -->
+    <div id="pop"></div>
+
+    <!-- Calm screen -->
+    <div id="calm">
+      <h2>You feel calmer now</h2>
+      <p>All the stress is gone. Take a breath.</p>
+      <button id="rbtn">Smash more plates</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
