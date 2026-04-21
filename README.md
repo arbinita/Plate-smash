@@ -8,7 +8,7 @@ A calm, satisfying stress relief game where you throw and smash plates against k
 
 ## What It Does
 
-Sometimes you just need to break something. Plate Smash gives you that release — safely, on screen. Drag any plate, aim at a wall, and let go. It shatters with a sharp ceramic crack sound and leaves cracks on the wall. Your stress bar drains with every smash until you feel calm.
+Sometimes you just need to break something. Plate Smash gives you that release — safely, on screen. Drag any plate, aim at a wall or anywhere, and let go. It shatters with a sharp ceramic crack sound and leaves cracks on the wall. Your stress bar drains slowly across ~20–30 satisfying smashes, giving you time to actually decompress before the calm screen appears.
 
 ---
 
@@ -16,12 +16,13 @@ Sometimes you just need to break something. Plate Smash gives you that release �
 
 - Drag and throw plates at any wall — left, right, top, or floor
 - Sharp ceramic crack sound generated with Web Audio API
-- Crack marks appear on the wall at the impact point
+- Crack marks appear on the wall at the impact point and slowly fade
 - Plates spin while flying through the air
 - Shards scatter and bounce off the floor
-- Stress bar drains with each smash
-- Calming word appears on every break — *"let go", "breathe", "release"*
+- Stress bar drains gradually — designed to take ~20–30 smashes for a full, satisfying release
+- Calming word appears on every break — "let go", "breathe", "release", "there it is"
 - Calm screen appears when all stress is gone
+- 7 plates on screen at all times — always something to throw
 - Fully responsive — works on desktop and mobile
 - No libraries, no frameworks, no cost — runs in any browser
 
@@ -59,55 +60,10 @@ open index.html
 
 1. You will see plates sitting on the kitchen counter
 2. Click and drag any plate
-3. Aim toward any wall and release — the direction and speed you drag determines the throw
+3. Aim toward any wall and release
 4. Watch it smash and hear the crack
-5. Keep going until the stress bar hits zero
+5. Keep going until the stress bar hits zero — it takes a while, and that's the point
 
 ---
 
 ## Project Structure
-
-```
-plate-smash/
-├── index.html    — game layout and structure
-├── style.css     — visual styling and responsive layout
-├── script.js     — all game logic, physics, audio, and input
-└── README.md
-```
-
----
-
-## Code Highlights
-
-**Physics** — each plate has velocity, gravity, and spin. Shards scatter on impact with individual trajectories and bounce off the floor once.
-
-**Sound** — the crack is synthesized entirely in the browser using Web Audio API. A noise buffer creates the impact, and three sine oscillators create the ceramic ring that follows.
-
-**Crack marks** — each smash generates 5–10 radiating crack lines from the impact point. They slowly fade over time.
-
-**No external dependencies** — Canvas API and Web Audio API are built into every modern browser. Zero cost, zero setup.
-
----
-
-## Deployment
-
-Deploy free on [Vercel](https://vercel.com):
-
-1. Push this repo to GitHub
-2. Go to vercel.com → Import project → Select this repo
-3. Click Deploy
-4. You get a live link in under 1 minute
-
----
-
-## Author
-
-**Arbinita Longjam**
-Frontend Developer
-National Taipei University of Technology (Taipei Tech)
-
----
-
-## Why I Built This
-
-Stress relief apps usually tell you to breathe or meditate. But sometimes the urge is physical — you want to *throw* something. This project explores that feeling through a safe, satisfying game mechanic. The calm kitchen setting and the slow stress bar drain are intentional — the goal is release, not aggression.

@@ -363,7 +363,7 @@ function smashPlate(p) {
   }
 
   // reduce stress
-  stress = Math.max(0, stress - (10 + Math.random() * 10));
+  stress = Math.max(0, stress - (3 + Math.random() * 3));
   smashed++;
 
   // remove plate and spawn a new one after delay
@@ -423,7 +423,7 @@ function init() {
   calm.style.display = "none";
   hint.style.opacity = "1";
 
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 7; i++) {
     plates.push(makePlate());
   }
 
